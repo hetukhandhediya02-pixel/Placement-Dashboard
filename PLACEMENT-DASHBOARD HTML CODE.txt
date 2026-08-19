@@ -1,0 +1,151 @@
+HTML CODE : 
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title> Placement Portal - Marwadi University </title>
+    <link rel="stylesheet" href="style.css" type="text/css" />
+</head>
+<body>
+    <header>
+        <div class="logo"> Marwadi University - Rajkot </div>
+        <nav class="top-nav">
+            <a href="#">Home</a>
+            <a href="#">About</a>
+            <a href="#">Contact</a>
+            <a href="#">Login</a>
+        </nav>
+    </header>
+    <div class="container">
+        <aside class="sidebar">
+        <a href="#">🏡 Home </a>
+        <a href="#">🎓 Placement</a>
+        <a href="#">💼 Recruitment</a>
+        <a href="#">👨‍🏫 Faculty</a>
+        <a href="#">📰 News</a>
+        </aside>
+        
+        <main class="content">
+            <h2> Recent Placements</h2>
+            <div class="cards">
+                <div class="card">
+                    <img class="a" src="BzZvokeAT8eOiBp91pa6JA.webp" alt="Profile" />
+                    <h3> Parlee Bhensadadia </h3>
+                    <p> L&T PVT LTD </p>
+                    <p> Package: ₹ 4.5 LPA </p>
+                </div>
+                <div class="card">
+                    <img class="b" src="images (1).jpeg" alt="Profile" />
+                    <h3> Parlee Bhensadadia </h3>
+                    <p> L&T PVT LTD </p>
+                    <p> Package: ₹ 4.5 LPA </p>
+                </div>
+                <div class="card">
+                    <img class="c" src="065119c850869128690e38cac8c466a9.jpg" alt="Profile" />
+                    <h3> Het Khandhediya </h3>
+                    <p> L&T PVT LTD </p>
+                    <p> Package: ₹ 4.5 LPA </p>
+                </div>
+                <div class="card">
+                    <img class="d" src="smiling-south-asian-man-with-short-black-hair-and-beard-in-business-suit-standing-outdoors-in-modern-city-photo.jpg" alt="Profile" />
+                    <h3> Parlee Bhensadadia </h3>
+                    <p> L&T PVT LTD </p>
+                    <p> Package: ₹ 4.5 LPA </p>
+                </div>
+                <div class="card">
+                    <img class="e" src="pngtree-professional-indian-businesswoman-smiling-with-arms-crossed-isolated-on-transparent-background-png-image_17392385.webp" alt="Profile" />
+                    <h3> Kumkum Chauhan </h3>
+                    <p> L&T PVT LTD </p>
+                    <p> Package: ₹ 4.5 LPA </p>
+                </div>
+            </div>
+        </main>
+    </div>
+    <footer>© &copy; 2025 Marwadi University -  Rajkot </footer>
+</body>
+</html>
+
+CSS CODE :
+
+body{
+    margin: 0px;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url(group-discussion-skills-for-placements-rntm3qscphgsh5z2ikcqfqjcc047a5asmzx9txqe14.webp);
+}
+header{
+    background: #002b5c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 20px;
+}
+.logo{
+    font-size: 20px;
+    font-weight: bold;
+}
+.top-nav a{
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+    background-color: aqua;
+    padding: 10px;
+    box-shadow: 5px 5px 5px gray;
+}
+.container{
+    display: flex;
+}
+.cards{
+      display: flex;
+      flex-wrap: wrap;
+      gap: 20px;
+}
+.card{
+    padding-left: 15px;
+    border: 2px solid black;
+    border-radius: 50dvw;
+    background-color: rgb(249, 247, 247);
+    width: 200px;
+    text-align: center;
+    box-shadow: 10px 10px 10px grey;
+    height: 400px;
+}
+.card img{
+    width: 100%;
+    height: 200px;
+    border-radius: 200px;
+    background-color: white;
+    background-position: center;
+}
+.sidebar{
+    min-height: calc(100vh-50px);
+    height: 620px;
+    width: 200px;
+    background-color: brown;
+    padding-top: 20px;
+    display: flex;
+    flex-direction: column;
+}
+.sidebar a:hover{
+    background-color: aqua;
+}
+.sidebar a{
+   text-decoration: none;
+   color: black;
+   background-color: bisque;
+   margin: 10px;
+}
+footer{
+    background: #002b5c;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 600px;
+}
+.content{
+    flex-grow: 1;
+    padding: 30px;
+}
